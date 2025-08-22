@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora de Pedidos</title>
+</head>
+<body>
+
+    <main>
+        <h1>Calculadora de Pedido</h1>
+
+        <!-- Dados do Cliente -->
+        <div class="cliente">
+            <label for="nome">Nome do Cliente:</label>
+            <input type="text" id="nome" placeholder="Digite o nome do cliente">
+        </div><br>
+
+        <!-- Dados do Pedido -->
+        <div>
+            <label for="preco">Preço do Produto (R$):</label>
+            <input type="number" id="preco" placeholder="Ex: 1.99">
+        </div><br>
+
+        <div>
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" placeholder="Ex: 1">
+        </div><br>
+
+        <div>
+            <label for="distancia">Distância (Km):</label>
+            <input type="number" id="distancia" placeholder="Ex: 2">
+        </div><br>
+
+        <div>
+            <label for="desconto">Desconto (%):</label>
+            <input type="number" id="desconto" placeholder="Ex: 5">
+        </div><br>
+
+        <!-- Botão para calcular o pedido-->
+        <button onclick="calcularPedido()">Calcular Pedido</button>
+
+        <!-- Resultado do pedido -->
+        <h2>Resumo do Pedido</h2>
+        <div id="resultado"></div>
+    </main>
+
+   <script src="script.js"></script> 
+</body>
+</html>
